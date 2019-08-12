@@ -1,3 +1,4 @@
 Welcome to the pdf-export wiki!
 
-`<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-na.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=US&source=ss&ref=as_ss_li_til&ad_type=product_link&tracking_id=belugasanity-20&language=en_US&marketplace=amazon&region=US&placement=B07Q6ZNJNT&asins=B07Q6ZNJNT&linkId=929395fb4491f80d900914d9f0cfefc0&show_border=true&link_opens_in_new_window=true"></iframe>`
+
+https://amzn.to/2KuPuPF
